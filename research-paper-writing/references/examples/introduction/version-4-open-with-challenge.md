@@ -3,7 +3,7 @@
 
 `Version 4: If the task is familiar, introduce applications directly and expose the target technical challenge in the opening paragraph via previous methods.`
 
-Expert notes (faithful translation):
+Expert notes:
 
 1. It is often good if the opening paragraph already states what we want to solve.
 2. But this style requires suitable conditions and is less common.

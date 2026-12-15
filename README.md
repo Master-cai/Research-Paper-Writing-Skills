@@ -21,7 +21,7 @@ This repository currently provides one skill package:
 
 Typical use cases:
 
-- Drafting or rewriting Abstract / Introduction / Method / Experiments / Conclusion
+- Drafting or rewriting Abstract / Introduction / Related Work / Method / Experiments / Conclusion
 - Improving paragraph flow and section logic
 - Checking claim-evidence alignment
 - Running pre-submission self-review from a reviewer mindset
@@ -32,11 +32,11 @@ Assume you are in the repository root.
 
 ### 1) Codex
 
-Copy the skill into `$CODEX_HOME/skills/`:
+Copy the skill into `${CODEX_HOME:-$HOME/.codex}/skills/`:
 
 ```bash
-mkdir -p "$CODEX_HOME/skills"
-cp -R research-paper-writing "$CODEX_HOME/skills/"
+mkdir -p "${CODEX_HOME:-$HOME/.codex}/skills"
+cp -R research-paper-writing "${CODEX_HOME:-$HOME/.codex}/skills/"
 ```
 
 Usage example:

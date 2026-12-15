@@ -1,8 +1,8 @@
 # Method Writing Common Issues (Reference Note)
 
-Original source mentioned in your notes:
+Original source reference:
 
-1. `Method writing common issues (PDF in your source notes)`
+1. `Method writing common issues` (PDF in Prof. Peng Sida's source notes)
 
 Usage recommendation:
 

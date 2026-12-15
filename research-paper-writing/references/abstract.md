@@ -42,7 +42,7 @@ Version 1 local cite:
 
 ## Version 2: Challenge -> Insight -> Contribution
 
-Introduce the technical challenge, then use one to two sentences to present the insight for solving the challenge, and then one sentence to present the technical contribution that implements this insight.
+Introduce the technical challenge, then use one to two sentences to present the insight for solving the challenge, and then one sentence to present the technical contribution that implements this insight. (Personally recommended.)
 
 ### Structure
 

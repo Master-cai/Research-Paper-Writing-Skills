@@ -1,7 +1,5 @@
 # Abstract Template A Examples (Challenge -> Contribution)
 
-Source scope: your original notes, "Version 1".
-
 ```latex
 \section{Abstract}
 % Task

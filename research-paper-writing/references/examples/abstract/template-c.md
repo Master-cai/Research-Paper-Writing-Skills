@@ -18,7 +18,7 @@
 % Experiment
 ```
 
-## Given example pattern (Deep Snake style from your text)
+## Example pattern (Deep Snake)
 
 1. `This paper introduces a novel contour-based approach named deep snake for real-time instance segmentation.`
 2. `Unlike some recent methods that directly regress the coordinates of the object boundary points from an image ...`

@@ -1,5 +1,7 @@
 # Skills: Research Paper Writing
 
+[English](./README.md).
+
 > 重要归属说明
 > 本仓库中的大部分写作经验与方法论来自彭思达老师公开的学习笔记：
 > https://pengsida.notion.site/c1a22465a0fa4b15a12985223916048e
@@ -19,7 +21,7 @@
 
 常见使用场景：
 
-- 撰写或重写 Abstract / Introduction / Method / Experiments / Conclusion
+- 撰写或重写 Abstract / Introduction / Related Work / Method / Experiments / Conclusion
 - 改善段落衔接与章节逻辑
 - 做 claim-evidence 对齐检查
 - 提交前从 reviewer 视角进行自审
@@ -30,11 +32,11 @@
 
 ### 1) Codex
 
-将技能复制到 `$CODEX_HOME/skills/`：
+将技能复制到 `${CODEX_HOME:-$HOME/.codex}/skills/`：
 
 ```bash
-mkdir -p "$CODEX_HOME/skills"
-cp -R research-paper-writing "$CODEX_HOME/skills/"
+mkdir -p "${CODEX_HOME:-$HOME/.codex}/skills"
+cp -R research-paper-writing "${CODEX_HOME:-$HOME/.codex}/skills/"
 ```
 
 使用示例：
