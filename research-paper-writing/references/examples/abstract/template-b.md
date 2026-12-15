@@ -24,7 +24,7 @@
 % Experiment
 ```
 
-## Given example pattern 2
+## Example pattern (Neural Body)
 
 1. `This paper addresses the challenge of novel view synthesis for a human performer from a very sparse set of camera views.`
 2. `... representation learning will be ill-posed if the views are highly sparse.`

@@ -188,9 +188,10 @@ flowchart TB
 1. `references/examples/method-examples.md`
 2. `references/examples/method/pre-writing-questions.md`
 3. `references/examples/method/module-triad-neural-body.md`
-4. `references/examples/method/module-design-instant-ngp.md`
-5. `references/examples/method/module-motivation-patterns.md`
-6. `references/examples/method/section-skeleton.md`
-7. `references/examples/method/overview-template.md`
-8. `references/examples/method/example-of-the-three-elements.md`
-9. `references/examples/method/method-writing-common-issues-note.md`
+4. `references/examples/method/neural-body-annotated-figure-text.md`
+5. `references/examples/method/module-design-instant-ngp.md`
+6. `references/examples/method/module-motivation-patterns.md`
+7. `references/examples/method/section-skeleton.md`
+8. `references/examples/method/overview-template.md`
+9. `references/examples/method/example-of-the-three-elements.md`
+10. `references/examples/method/method-writing-common-issues-note.md`

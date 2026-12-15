@@ -168,13 +168,13 @@ Purpose:
 2. Build reader curiosity about how to solve this challenge.
 3. Make motivation/benefit of our method clear.
 
-Key logic before writing (faithful translation):
+Key logic before writing:
 
 1. First make clear the logic for "leading to the technical challenge we solved".
 2. For existing tasks: identify which recent methods have this challenge, why those methods exist, and optionally what earlier challenge they were trying to solve.
 3. For novel tasks: at minimum, define the technical challenge solved by our pipeline.
 
-Important warning :
+Important warning:
 
 1. Do not first present a naive solution and then describe our improvement over it.
 2. That writing makes the work look like a low-score incremental patch.
@@ -393,11 +393,12 @@ Local cite:
 6. `references/examples/introduction/technical-challenge-version-1-existing-task.md`
 7. `references/examples/introduction/technical-challenge-version-2-existing-task-insight-backed-by-traditional.md`
 8. `references/examples/introduction/technical-challenge-version-3-novel-task.md`
-9. `references/examples/introduction/pipeline-version-1-one-contribution-multi-advantages.md`
-10. `references/examples/introduction/pipeline-version-2-two-contributions.md`
-11. `references/examples/introduction/pipeline-version-3-new-module-on-existing-pipeline.md`
-12. `references/examples/introduction/pipeline-version-4-observation-driven.md`
-13. `references/examples/introduction/pipeline-not-recommended-abstract-only.md`
+9. `references/examples/introduction/novel-task-challenge-decomposition.md`
+10. `references/examples/introduction/pipeline-version-1-one-contribution-multi-advantages.md`
+11. `references/examples/introduction/pipeline-version-2-two-contributions.md`
+12. `references/examples/introduction/pipeline-version-3-new-module-on-existing-pipeline.md`
+13. `references/examples/introduction/pipeline-version-4-observation-driven.md`
+14. `references/examples/introduction/pipeline-not-recommended-abstract-only.md`
 
 ## Quick Quality Checklist
 

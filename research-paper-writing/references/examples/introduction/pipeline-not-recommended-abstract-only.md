@@ -3,7 +3,7 @@
 
 `Not recommended: If the method is simple, do not avoid concrete method details in Introduction and only discuss abstract insight to make it look novel.`
 
-Expert note (faithful translation):
+Expert note:
 
 1. The craft of this writing template is how to make a simple pipeline look novel.
 2. Note: this is not about making the insight look novel, but about making the pipeline steps look novel.
